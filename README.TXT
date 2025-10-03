@@ -1,12 +1,5 @@
-------------------------------------------------------------------------
-This is the project README file. Here, you should describe your project.
-Tell the reader (someone who does not know anything about this project)
-all they need to know. The comments should usually include at least:
-------------------------------------------------------------------------
-
-PROJECT TITLE:
-PURPOSE OF PROJECT:
-VERSION or DATE:
-HOW TO START THIS PROJECT:
-AUTHORS:
-USER INSTRUCTIONS:
+26. We check how many keys-pair there are.Can use the size() method
+28.we get an error message, because you are able to add 2 same values,as long as the keys are different.
+30.public boolean containsValue(Object value)
+31.Nothing will happen.Unless there is a println.
+32.We use keySet()

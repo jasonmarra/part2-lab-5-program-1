@@ -1,4 +1,4 @@
-
+import java.util.HashMap;
 /**
  * Write a description of class Maptester here.
  *
@@ -18,18 +18,11 @@ public class Maptester
     public Maptester()
     {
         // initialise instance variables
-        x = 0;
+        contacts = new HashMap<>();
     }
-
-    /**
-     * An example of a method - replace this comment with your own
-     *
-     * @param  y  a sample parameter for a method
-     * @return    the sum of x and y
-     */
-    public int sampleMethod(int y)
+    
+    public String lookupNumber(String name)
     {
-        // put your code here
-        return x + y;
+        return contacts.get(name);
     }
 }
